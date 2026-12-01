@@ -25,13 +25,13 @@ Przygotuj podgląd tekstu z możliwością powiększania. Dodaj Slider ustawiaj�
 
 Konwerter ma przeliczać procent powiększenia na właściwość FontSize. Rozmiar czcionki ma zmieniać się proporcjonalnie: przy 100% wynosi 20, przy 50% — 10, a przy 200% — 40. Początkowo ustaw 100%.
 
-7. Priorytet zgłoszenia
+5. Priorytet zgłoszenia
 
 Dodaj Picker z priorytetami zgłoszenia: „Zwykły”, „Ważny” i „Pilny”. Obok umieść BoxView będący kolorowym oznaczeniem wybranego priorytetu.
 
 Konwerter ma zamieniać wybraną nazwę na kolor: szary dla zwykłego zgłoszenia, pomarańczowy dla ważnego i czerwony dla pilnego. Początkowo wybierz „Zwykły”.
 
-9. Dostępność książek w bibliotece
+6. Dostępność książek w bibliotece
 
 Wyświetl w CollectionView trzy przykładowe książki. Każda książka ma mieć właściwość z tytułem oraz właściwość logiczną informującą o jej dostępności.
 
