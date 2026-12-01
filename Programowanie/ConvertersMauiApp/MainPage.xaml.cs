@@ -1,4 +1,5 @@
-﻿namespace ConvertersMauiApp
+﻿
+namespace ConvertersMauiApp
 {
     public partial class MainPage : ContentPage
     {
@@ -33,9 +34,16 @@
             get { return textGrade; }
             set { textGrade = value; OnPropertyChanged(); }
         }
+
+
         public MainPage()
         {
             InitializeComponent();
+        }
+
+        private void Button_Clicked(object sender, EventArgs e)
+        {
+            colorBoxView.Color = new Color(0, 127, 255);
         }
     }
 }
