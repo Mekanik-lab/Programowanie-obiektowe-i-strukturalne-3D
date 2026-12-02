@@ -39,12 +39,48 @@ W szablonie elementu wyświetl tytuł i komunikat „Dostępna” albo „Wypoż
 
 */
 
+using ConvertersPracticeMauiApp.Data;
+using System.Collections.ObjectModel;
+
 namespace ConvertersPracticeMauiApp
 {
     public partial class MainPage : ContentPage
     {
+        public ObservableCollection<Book> Library { get; set; }
+
+        private Book selectedBook;
+
+        public Book SelectedBook
+        {
+            get { return selectedBook; }
+            set { selectedBook = value; OnPropertyChanged(); }
+        }
+
         public MainPage()
         {
+            Library = new ObservableCollection<Book>()
+            {
+                new Book()
+                {
+                    Title = "Bogaty ojceic, biedny ojciec",
+                    IsAvaible = true
+                },
+
+                new Book()
+                {
+                    Title = "Mit przedsiębiorczości",
+                    IsAvaible = false
+                },
+
+                new Book()
+                {
+                    Title = "Wilk z Wall Street",
+                    IsAvaible = true
+                }
+            };
+
+            SelectedBook = Library.First();
+
             InitializeComponent();
         }
     }
